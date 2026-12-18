@@ -1,0 +1,10 @@
+{
+    "name": "仿大佬论坛主题",
+    "brief": "仿 bing.you 米黄纸质风格的 Xiuno 主题，仅样式不改功能。WorkBuddy & likeweixue 出品。",
+    "version": "1.0",
+    "bbs_version": "4.0.4",
+    "installed": 1,
+    "enable": 1,
+    "hooks_rank": [],
+    "dependencies": []
+}
